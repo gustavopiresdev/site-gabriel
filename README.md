@@ -2,7 +2,7 @@
 
 Site de reservas para uma empresa de transfer que liga o Aeroporto de São Luís a Barreirinhas, Santo Amaro, Atins, Tutóia, Parnaíba e Jericoacoara, pela Rota das Emoções.
 
-**🔗 Ao vivo:** [exploretuors.netlify.app](https://exploretuors.netlify.app/)
+**🔗 Ao vivo:** [exploretuorstransfer.netlify.app](https://exploretuorstransfer.netlify.app/)
 
 <p align="center">
   <img src="docs/desktop.jpg" alt="Versão desktop" width="72%">

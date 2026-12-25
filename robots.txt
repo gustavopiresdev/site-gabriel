@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://exploretuors.netlify.app/sitemap.xml
+Sitemap: https://exploretuorstransfer.netlify.app/sitemap.xml
